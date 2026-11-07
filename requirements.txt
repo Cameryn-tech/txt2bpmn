@@ -1,0 +1,5 @@
+processpiper
+openai
+fastapi[standard]
+pydantic-settings
+uvicorn[standard]

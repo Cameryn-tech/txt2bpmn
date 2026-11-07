@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPMN Generator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Верхняя панель: переключатель темы + разделитель -->
+    <header class="topbar">
+        <div class="theme-switcher">
+            <button type="button" class="theme-button active" data-theme-value="light" aria-label="Светлая тема" title="Светлая тема">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2"></path>
+                    <path d="M12 20v2"></path>
+                    <path d="m4.93 4.93 1.41 1.41"></path>
+                    <path d="m17.66 17.66 1.41 1.41"></path>
+                    <path d="M2 12h2"></path>
+                    <path d="M20 12h2"></path>
+                    <path d="m6.34 17.66-1.41 1.41"></path>
+                    <path d="m19.07 4.93-1.41 1.41"></path>
+                </svg>
+            </button>
+            <button type="button" class="theme-button" data-theme-value="dark" aria-label="Тёмная тема" title="Тёмная тема">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <hr class="topbar-divider">
+
+    <div class="app">
+        <!-- Левая часть: область диаграммы -->
+        <section class="diagram-panel">
+            <div class="diagram-header">
+                <h2>Ваша BPMN-диаграмма</h2>
+            </div>
+            <div class="diagram-area" id="diagramArea">
+                <div class="placeholder" id="placeholder">
+                    <p>Здесь появится диаграмма,</p>
+                    <p>как только вы опишете процесс в чате →</p>
+                </div>
+                <img id="diagramImage" class="diagram-image hidden" alt="BPMN диаграмма">
+                <div class="spinner hidden" id="spinner">
+                    <div class="spinner-circle"></div>
+                    <p>Генерирую диаграмму...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Правая часть: чат -->
+        <section class="chat-panel">
+            <div class="chat-header">
+                <h2>Опишите бизнес-процесс</h2>
+                <p class="chat-subtitle">Расскажите своими словами, что происходит — я нарисую диаграмму</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-bubble">
+                        Привет! Опишите процесс, например: «Клиент оставляет заявку, менеджер её обрабатывает и передаёт на склад». Я сгенерирую BPMN-диаграмму.
+                    </div>
+                </div>
+            </div>
+
+            <form class="chat-input-form" id="chatForm">
+                <textarea
+                    id="userInput"
+                    class="chat-input"
+                    placeholder="Например: Сотрудник подаёт заявку на отпуск, руководитель её одобряет или отклоняет..."
+                    rows="3"
+                ></textarea>
+                <button type="submit" class="send-button" id="sendButton">
+                    Сгенерировать
+                </button>
+            </form>
+        </section>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

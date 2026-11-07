@@ -1,0 +1,20 @@
+# Виртуальное окружение
+.venv/
+
+# Логи
+logs/
+*.log
+
+# Секреты
+.env
+
+# Git
+.git/
+.gitignore
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Тестовые скрипты
+scripts/
