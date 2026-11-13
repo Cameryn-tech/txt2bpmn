@@ -45,9 +45,9 @@
 4. **Запуск приложения**
     ```bash
     cd src
-    uvicorn backend.main:app --reload
+    uvicorn backend.main:app --reload --port 54210
     ```
-    Откройте [http://localhost:8000](http://localhost:8000)
+    Откройте [http://localhost:54210](http://localhost:54210)
 
 ### Вариант 2: Запуск через Docker (для развертывания)
 
@@ -62,11 +62,11 @@
 
 2. **Запуск контейнера**
     ```bash
-    docker run -d -p 8000:8000 --env-file .env --name bpmn-app txt2bpmn
+    docker run -d -p 54210:54210 --env-file .env --name bpmn-app txt2bpmn
     ```
 
 3. **Проверка**
-    Откройте [http://localhost:8000](http://localhost:8000)
+    Откройте [http://localhost:54210](http://localhost:54210)
     *Если контейнер не запустился, проверьте логи:*
     ```bash
     docker logs bpmn-app
