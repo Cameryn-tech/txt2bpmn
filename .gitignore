@@ -9,3 +9,7 @@
 # Логи
 /logs/
 *.log
+
+# Кэш Python
+__pycache__/
+*.pyc
