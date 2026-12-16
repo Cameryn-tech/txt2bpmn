@@ -12,10 +12,10 @@ class Settings(BaseSettings):
 
     # LLM
     llm_models: list[str] = [
-        "cohere/north-mini-code:free",
+        "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3.5-super-vl:free",
-        "xingchen-agi/xing4.0-29b-a4b:free",
-        "nvidia/nemotron-3-ultra-550b-a55b:free"
+        "recursive/flint-v1.1:free",
+        "liquid/lfm-3-1.7b:free"
     ]
     llm_timeout: float = 30.0
     llm_temperature: float = 0.2
