@@ -24,7 +24,7 @@
 
 1. **Клонирование репозитория**
     ```bash
-    git clone https://github.com/saturn805/txt2bpmn.git
+    git clone https://github.com/Cameryn-tech/txt2bpmn.git
     cd txt2bpmn
     ```
 
